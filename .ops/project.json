@@ -1,7 +1,7 @@
 {
   "name": "ops-template",
   "ecosystem": "ops-universe",
-  "maturity": "developer-preview",
+  "maturity": "scaffolded",
   "schemaVersion": 1,
   "palette": "ops-template"
 }
